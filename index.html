@@ -2,204 +2,231 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Jubilee - Clement Uzoma Ogbuewu</title>
 
-<title>My Golden Jubilee Confession</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-<style>
-* {
-    box-sizing: border-box;
-}
+        body {
+            font-family: Georgia, 'Times New Roman', serif;
+            background: linear-gradient(135deg, #001b12, #064b32, #002719);
+            color: #fff8e7;
+            min-height: 100vh;
+            padding: 25px 15px;
+        }
 
-body {
-    margin: 0;
-    padding: 25px 15px;
-    background: linear-gradient(145deg, #052d20, #064b32, #022719);
-    color: #fff8e7;
-    font-family: Georgia, serif;
-    text-align: center;
-}
+        .container {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+            padding: 35px 22px;
+            border: 2px solid #c9a449;
+            border-radius: 18px;
+            background: rgba(0, 25, 16, 0.78);
+            box-shadow: 0 0 25px rgba(0, 0, 0, 0.35);
+        }
 
-.container {
-    max-width: 760px;
-    margin: auto;
-    padding: 25px;
-    border: 1px solid #c9a64b;
-    border-radius: 15px;
-    background: rgba(0, 25, 16, 0.65);
-    box-shadow: 0 0 25px rgba(0,0,0,0.3);
-}
+        h1 {
+            color: #e2c16b;
+            font-size: clamp(32px, 7vw, 54px);
+            letter-spacing: 4px;
+            margin-bottom: 15px;
+        }
 
-h1 {
-    color: #e4c36b;
-    font-size: clamp(25px, 5vw, 40px);
-    margin-bottom: 8px;
-}
+        .celebrant {
+            color: #f0d58a;
+            font-size: clamp(19px, 4vw, 29px);
+            line-height: 1.5;
+            margin-bottom: 8px;
+        }
 
-.subtitle {
-    color: #f0d991;
-    letter-spacing: 4px;
-    font-size: 14px;
-    margin-bottom: 25px;
-}
+        .subtitle {
+            color: #ffffff;
+            letter-spacing: 4px;
+            font-size: 13px;
+            margin-bottom: 30px;
+        }
 
-/* PHOTO FRAME */
-.slideshow {
-    width: 100%;
-    max-width: 480px;
-    aspect-ratio: 4 / 3;
-    height: auto;
-    margin: 0 auto 30px;
-    border: 3px solid #d4af57;
-    border-radius: 12px;
-    overflow: hidden;
-    background: #031d14;
-}
+        .slideshow {
+            width: min(100%, 360px);
+            aspect-ratio: 9 / 16;
+            margin: 0 auto 35px;
+            border: 3px solid #d4af57;
+            border-radius: 12px;
+            overflow: hidden;
+            background: #031d14;
+        }
 
-.slideshow img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    opacity: 1;
-    transition: opacity 2.5s ease-in-out;
-}
+        .slideshow img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            opacity: 1;
+            transition: opacity 2.5s ease-in-out;
+        }
 
-.slideshow img.fade {
-    opacity: 0;
-}
+        .slideshow img.fade {
+            opacity: 0;
+        }
 
-h2 {
-    color: #e4c36b;
-    font-size: 24px;
-}
+        .confession {
+            max-width: 680px;
+            margin: auto;
+            line-height: 1.9;
+            font-size: 17px;
+        }
 
-.confession {
-    font-size: 18px;
-    line-height: 1.9;
-    text-align: left;
-    padding: 10px 5px;
-}
+        .confession h2 {
+            color: #e2c16b;
+            font-size: 25px;
+            letter-spacing: 2px;
+            margin-bottom: 22px;
+        }
 
-.highlight {
-    color: #f0d27c;
-    font-weight: bold;
-    text-align: center;
-    font-size: 19px;
-}
+        .confession p {
+            margin-bottom: 18px;
+        }
 
-footer {
-    margin-top: 25px;
-    color: #d8bd75;
-    font-size: 14px;
-}
+        .highlight {
+            color: #f0d58a;
+            font-weight: bold;
+            font-size: 18px;
+        }
 
-@media (max-width: 500px) {
-    .container {
-        padding: 18px;
-    }
+        footer {
+            margin-top: 35px;
+            padding-top: 20px;
+            border-top: 1px solid #a98a42;
+            color: #e2c16b;
+            letter-spacing: 2px;
+            font-size: 13px;
+        }
 
-    .confession {
-        font-size: 16px;
-    }
+        @media (max-width: 600px) {
+            body {
+                padding: 12px 8px;
+            }
 
-    .slideshow {
-        max-width: 100%;
-    }
-}
-</style>
+            .container {
+                padding: 28px 14px;
+            }
+
+            .subtitle {
+                letter-spacing: 2px;
+            }
+
+            .confession {
+                font-size: 16px;
+            }
+
+            .confession h2 {
+                font-size: 21px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-<div class="container">
+    <main class="container">
 
-    <h1>50 GOLDEN JUBILEE</h1>
-    <div class="subtitle">A CELEBRATION OF GRACE</div>
+        <h1>50 GOLDEN JUBILEE</h1>
 
-    <div class="slideshow">
-        <img
-            id="jubileePhoto"
-            src="Daddy%20Native%20brown.jpeg"
-            alt="Golden Jubilee celebration"
-        >
-    </div>
+        <h2 class="celebrant">
+            MR. / MRS. CLEMENT UZOMA OGBUEWU
+        </h2>
 
-    <h2>MY GOLDEN JUBILEE CONFESSION</h2>
+        <p class="subtitle">A CELEBRATION OF GRACE</p>
 
-    <div class="confession">
+        <div class="slideshow">
+            <img
+                id="jubileePhoto"
+                src="Daddy%20Native%20brown.jpeg"
+                alt="Golden Jubilee celebration"
+            >
+        </div>
 
-        <p>
-            I am covenanted with long life, sound health,
-            prosperity and divine preservation. My strength
-            is renewed daily, and my youth is refreshed like
-            the eagle's.
-        </p>
+        <section class="confession">
 
-        <p>
-            I flourish in divine health, walk in supernatural
-            favour and experience continuous increase. I am
-            preserved from sickness, evil and premature death.
-        </p>
+            <h2>MY GOLDEN JUBILEE CONFESSION</h2>
 
-        <p>
-            My latter years shall be greater than my former
-            years. I shall remain fruitful, prosperous and
-            impactful, enjoying God's blessings all the days
-            of my life.
-        </p>
+            <p>
+                I am covenanted with long life, sound health,
+                prosperity and divine preservation. My strength
+                is renewed daily, and my youth is refreshed like
+                the eagle's.
+            </p>
 
-        <p class="highlight">
-            MY GOLDEN YEARS ARE YEARS OF GREATER GLORY,
-            ABUNDANT BLESSINGS AND ENDLESS TESTIMONIES!
-        </p>
+            <p>
+                I flourish in divine health, walk in supernatural
+                favour and experience continuous increase. I am
+                preserved from sickness, evil and premature death.
+            </p>
 
-        <p class="highlight">
-            In Jesus' mighty name. Amen!
-        </p>
+            <p>
+                My latter years shall be greater than my former
+                years. I shall remain fruitful, prosperous and
+                impactful, enjoying God's blessings all the days
+                of my life.
+            </p>
 
-    </div>
+            <p class="highlight">
+                MY GOLDEN YEARS ARE YEARS OF GREATER GLORY,
+                ABUNDANT BLESSINGS AND ENDLESS TESTIMONIES!
+            </p>
 
-    <footer>
-        50 YEARS OF GRACE • FAVOUR • TESTIMONIES
-    </footer>
+            <p><strong>In Jesus' mighty name. Amen!</strong></p>
 
-</div>
+        </section>
 
-<script>
-const photos = [
-    "Daddy%20Native%20brown.jpeg",
-    "Daddy%20Full.jpeg",
-    "Daddy%20and%20Mummy.jpeg",
-    "Daddy%20Yoruba.jpeg",
-    "Daddy%20Native%20Red.jpeg"
-];
+        <footer>
+            50 YEARS OF GRACE • FAVOUR • TESTIMONIES
+        </footer>
 
-let currentPhoto = 0;
+    </main>
 
-const photoElement = document.getElementById("jubileePhoto");
+    <script>
+        const photos = [
+            "Daddy%20Native%20brown.jpeg",
+            "Daddy%20Full.jpeg",
+            "Daddy%20and%20Mummy.jpeg",
+            "Daddy%20Yoruba.jpeg",
+            "Daddy%20Native%20Red.jpeg"
+        ];
 
-setInterval(() => {
+        let currentPhoto = 0;
 
-    photoElement.classList.add("fade");
+        const photoElement = document.getElementById("jubileePhoto");
 
-    setTimeout(() => {
+        setInterval(() => {
+            photoElement.classList.add("fade");
 
-        currentPhoto = (currentPhoto + 1) % photos.length;
+            setTimeout(() => {
+                currentPhoto = (currentPhoto + 1) % photos.length;
 
-        const nextPhoto = new Image();
+                const nextPhoto = new Image();
 
-        nextPhoto.onload = () => {
-            photoElement.src = nextPhoto.src;
-            photoElement.classList.remove("fade");
-        };
+                nextPhoto.onload = () => {
+                    photoElement.src = nextPhoto.src;
+                    photoElement.classList.remove("fade");
+                };
 
-        nextPhoto.src = photos[currentPhoto];
+                nextPhoto.onerror = () => {
+                    photoElement.classList.remove("fade");
+                };
 
-    }, 2500);
+                nextPhoto.src = photos[currentPhoto];
 
-}, 8000);
-</script>
+            }, 2500);
+
+        }, 8000);
+    </script>
 
 </body>
 </html>
