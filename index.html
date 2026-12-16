@@ -44,10 +44,12 @@ h1 {
     margin-bottom: 25px;
 }
 
+/* PHOTO FRAME */
 .slideshow {
     width: 100%;
     max-width: 480px;
-    height: 390px;
+    aspect-ratio: 4 / 3;
+    height: auto;
     margin: 0 auto 30px;
     border: 3px solid #d4af57;
     border-radius: 12px;
@@ -58,7 +60,7 @@ h1 {
 .slideshow img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     opacity: 1;
     transition: opacity 2.5s ease-in-out;
 }
@@ -90,6 +92,20 @@ footer {
     margin-top: 25px;
     color: #d8bd75;
     font-size: 14px;
+}
+
+@media (max-width: 500px) {
+    .container {
+        padding: 18px;
+    }
+
+    .confession {
+        font-size: 16px;
+    }
+
+    .slideshow {
+        max-width: 100%;
+    }
 }
 </style>
 </head>
@@ -171,11 +187,14 @@ setInterval(() => {
 
         currentPhoto = (currentPhoto + 1) % photos.length;
 
-        photoElement.onload = () => {
+        const nextPhoto = new Image();
+
+        nextPhoto.onload = () => {
+            photoElement.src = nextPhoto.src;
             photoElement.classList.remove("fade");
         };
 
-        photoElement.src = photos[currentPhoto];
+        nextPhoto.src = photos[currentPhoto];
 
     }, 2500);
 
@@ -184,3 +203,4 @@ setInterval(() => {
 
 </body>
 </html>
+
