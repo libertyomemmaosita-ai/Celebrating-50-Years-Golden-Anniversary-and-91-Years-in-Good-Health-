@@ -4,7 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Golden Jubilee | Covenant Confession</title>
+
+<title>My Golden Jubilee Confession</title>
 
 <style>
 * {
@@ -13,124 +14,82 @@
 
 body {
     margin: 0;
-    padding: 30px 15px;
-    background: #071629;
-    color: white;
+    padding: 25px 15px;
+    background: linear-gradient(145deg, #052d20, #064b32, #022719);
+    color: #fff8e7;
     font-family: Georgia, serif;
+    text-align: center;
 }
 
 .container {
-    max-width: 720px;
+    max-width: 760px;
     margin: auto;
-    padding: 30px 25px;
-    text-align: center;
-    background: #102b49;
-    border: 2px solid #c9a44c;
-    border-radius: 8px;
-}
-
-.eyebrow {
-    color: #d9b85f;
-    font: bold 12px Arial, sans-serif;
-    letter-spacing: 4px;
-}
-
-.number {
-    color: #e4c477;
-    font-size: 75px;
-    margin: 15px 0 0;
-}
-
-.years {
-    color: #d9b85f;
-    font: 13px Arial, sans-serif;
-    letter-spacing: 6px;
-}
-
-.divider {
-    width: 70px;
-    height: 2px;
-    background: #c9a44c;
-    margin: 25px auto;
-}
-
-/* PHOTO SLIDESHOW */
-
-.slideshow {
-    position: relative;
-    width: 100%;
-    max-width: 480px;
-    height: 420px;
-    margin: 25px auto;
-    overflow: hidden;
-    border: 3px solid #c9a44c;
-    border-radius: 7px;
-    background: #071629;
-}
-
-.slideshow img {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    opacity: 0;
-    transition: opacity 1.2s ease;
-}
-
-.slideshow img.active {
-    opacity: 1;
+    padding: 25px;
+    border: 1px solid #c9a64b;
+    border-radius: 15px;
+    background: rgba(0, 25, 16, 0.65);
+    box-shadow: 0 0 25px rgba(0,0,0,0.3);
 }
 
 h1 {
-    color: #e4c477;
-    font-size: 25px;
-    line-height: 1.5;
-    letter-spacing: 1px;
+    color: #e4c36b;
+    font-size: clamp(25px, 5vw, 40px);
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #f0d991;
+    letter-spacing: 4px;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.slideshow {
+    width: 100%;
+    max-width: 480px;
+    height: 390px;
+    margin: 0 auto 30px;
+    border: 3px solid #d4af57;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #031d14;
+}
+
+.slideshow img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 1;
+    transition: opacity 2.5s ease-in-out;
+}
+
+.slideshow img.fade {
+    opacity: 0;
+}
+
+h2 {
+    color: #e4c36b;
+    font-size: 24px;
 }
 
 .confession {
     font-size: 18px;
     line-height: 1.9;
-    text-align: center;
-    color: #f4f1e9;
-    margin: 25px 0;
+    text-align: left;
+    padding: 10px 5px;
 }
 
 .highlight {
-    color: #e4c477;
+    color: #f0d27c;
     font-weight: bold;
-    font-size: 17px;
-    line-height: 1.8;
+    text-align: center;
+    font-size: 19px;
 }
 
-.footer {
-    color: #d9b85f;
-    font: 11px Arial, sans-serif;
-    letter-spacing: 3px;
-    margin-top: 30px;
-}
-
-@media(max-width: 480px) {
-    .container {
-        padding: 25px 17px;
-    }
-
-    .slideshow {
-        height: 350px;
-    }
-
-    .number {
-        font-size: 65px;
-    }
-
-    h1 {
-        font-size: 21px;
-    }
-
-    .confession {
-        font-size: 16px;
-    }
+footer {
+    margin-top: 25px;
+    color: #d8bd75;
+    font-size: 14px;
 }
 </style>
 </head>
@@ -139,85 +98,88 @@ h1 {
 
 <div class="container">
 
-    <div class="eyebrow">CELEBRATING GOD'S FAITHFULNESS</div>
-
-    <div class="number">50</div>
-    <div class="years">GOLDEN JUBILEE</div>
-
-    <div class="divider"></div>
+    <h1>50 GOLDEN JUBILEE</h1>
+    <div class="subtitle">A CELEBRATION OF GRACE</div>
 
     <div class="slideshow">
-
-        <img src="Daddy%20Native%20brown.jpeg"
-             class="active" alt="Golden Jubilee celebrant">
-
-        <img src="Daddy%20Full.jpeg"
-             alt="Golden Jubilee celebrant">
-
-        <img src="Daddy%20and%20Mummy.jpeg"
-             alt="Daddy and Mummy">
-
-        <img src="Daddy%20Yoruba.jpeg"
-             alt="Golden Jubilee celebrant">
-
-        <img src="Daddy%20Native%20Red.jpeg"
-             alt="Golden Jubilee celebrant">
-
+        <img
+            id="jubileePhoto"
+            src="Daddy%20Native%20brown.jpeg"
+            alt="Golden Jubilee celebration"
+        >
     </div>
 
-    <h1>MY GOLDEN JUBILEE<br>COVENANT CONFESSION</h1>
-
-    <div class="divider"></div>
+    <h2>MY GOLDEN JUBILEE CONFESSION</h2>
 
     <div class="confession">
 
-        I am covenanted with long life, sound health,
-        prosperity and divine preservation. My strength
-        is renewed daily, and my youth is refreshed
-        like the eagle's.
+        <p>
+            I am covenanted with long life, sound health,
+            prosperity and divine preservation. My strength
+            is renewed daily, and my youth is refreshed like
+            the eagle's.
+        </p>
 
-        <br><br>
+        <p>
+            I flourish in divine health, walk in supernatural
+            favour and experience continuous increase. I am
+            preserved from sickness, evil and premature death.
+        </p>
 
-        I flourish in divine health, walk in supernatural
-        favour and experience continuous increase.
-        I am preserved from sickness, evil and
-        premature death.
+        <p>
+            My latter years shall be greater than my former
+            years. I shall remain fruitful, prosperous and
+            impactful, enjoying God's blessings all the days
+            of my life.
+        </p>
 
-        <br><br>
+        <p class="highlight">
+            MY GOLDEN YEARS ARE YEARS OF GREATER GLORY,
+            ABUNDANT BLESSINGS AND ENDLESS TESTIMONIES!
+        </p>
 
-        My latter years shall be greater than my former
-        years. I shall remain fruitful, prosperous and
-        impactful, enjoying God's blessings all the
-        days of my life.
+        <p class="highlight">
+            In Jesus' mighty name. Amen!
+        </p>
 
     </div>
 
-    <div class="divider"></div>
-
-    <div class="highlight">
-        MY GOLDEN YEARS ARE YEARS OF GREATER GLORY,
-        ABUNDANT BLESSINGS AND ENDLESS TESTIMONIES!
-        <br><br>
-        IN JESUS' MIGHTY NAME. AMEN!
-    </div>
-
-    <div class="footer">
-        LONG LIFE • SOUND HEALTH • PROSPERITY
-    </div>
+    <footer>
+        50 YEARS OF GRACE • FAVOUR • TESTIMONIES
+    </footer>
 
 </div>
 
 <script>
-const photos = document.querySelectorAll(".slideshow img");
-let current = 0;
+const photos = [
+    "Daddy%20Native%20brown.jpeg",
+    "Daddy%20Full.jpeg",
+    "Daddy%20and%20Mummy.jpeg",
+    "Daddy%20Yoruba.jpeg",
+    "Daddy%20Native%20Red.jpeg"
+];
+
+let currentPhoto = 0;
+
+const photoElement = document.getElementById("jubileePhoto");
 
 setInterval(() => {
-    photos[current].classList.remove("active");
 
-    current = (current + 1) % photos.length;
+    photoElement.classList.add("fade");
 
-    photos[current].classList.add("active");
-}, 5000);
+    setTimeout(() => {
+
+        currentPhoto = (currentPhoto + 1) % photos.length;
+
+        photoElement.onload = () => {
+            photoElement.classList.remove("fade");
+        };
+
+        photoElement.src = photos[currentPhoto];
+
+    }, 2500);
+
+}, 8000);
 </script>
 
 </body>
